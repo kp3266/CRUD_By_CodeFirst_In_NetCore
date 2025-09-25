@@ -23,6 +23,7 @@ namespace CodeFirst.Controllers
         // GET: Products/Details/5
         public ActionResult Details(int? id)
         {
+            // Check if the id parameter is null
             if (id == null)
             {
                 return new HttpStatusCodeResult(HttpStatusCode.BadRequest);
